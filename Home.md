@@ -1,8 +1,9 @@
 Welcome to the NX-Bluetooth-Remote wiki!
-
+# Prototype #1
 * Selfie of working prototype - Now it is a mess, but it will fit into nice little box later. :-)
 ![](https://raw.githubusercontent.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/master/other/wiki/images/10199047A.jpg)
 
+# Prototype #2
 * Selfie of new working prototype based on Arduino Nano 3.0 (Clone) and its parts (+new power module) and box that will hide this little mess.:-)
 ![](https://raw.githubusercontent.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/master/other/wiki/images/12130039A.jpg)
 ![](https://raw.githubusercontent.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/master/other/wiki/images/12129008A.jpg)
