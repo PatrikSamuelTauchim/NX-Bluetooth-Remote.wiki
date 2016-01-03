@@ -6,7 +6,7 @@
 
 ## Prototype #2.1
 * Rewired TX/RX to D3 and D4 pins from hardware TX/RX pins. There was communication conflict with integrated USB-to-serial chip. Software serial is now used to comunicate with Bluetooth module. It just works.
-* Finally working Android App - More at Software wikipage [ADD LINK]
+* Finally working Android App - More information and download link at [Software Page](https://github.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/wiki/Software)
 
 # Part list:
 * [Nano V3.0 ATMEGA328P Development Board for Arduino](http://www.dx.com/p/396797) - Clone of Arduino Nano V3
@@ -19,5 +19,5 @@
 ![](https://raw.githubusercontent.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/master/other/wiki/images/12129008A.jpg)
 
 # Schematics
-Quick Schematics from photos of modules in MS Paint.
+Quick schematics made from photos of modules in MS Paint.
 ![](https://raw.githubusercontent.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/master/other/wiki/images/NXBluetoothRemoteSchematicsV2.1.jpg)
