@@ -8,7 +8,6 @@
 * Rewired TX/RX to D3 and D4 pins from hardware TX/RX pins. There was communication conflict with integrated USB-to-serial chip. Software serial is now used to comunicate with Bluetooth module. It just works.
 * Finally working Android App - More at Software wikipage [ADD LINK]
 
-![](https://github.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/blob/master/other/wiki/images/Screenshot_2015-12-30-21-23-27.png)
 # Part list:
 * [Nano V3.0 ATMEGA328P Development Board for Arduino](http://www.dx.com/p/396797) - Clone of Arduino Nano V3
 * [JY-MCU Bluetooth Wireless Serial Port Module for Arduino](http://www.dx.com/p/104299) - BlueTooth Module
