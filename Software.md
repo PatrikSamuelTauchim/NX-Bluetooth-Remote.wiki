@@ -14,7 +14,7 @@ Command consist of 3 comma (,) separated values (CSV), terminated with semicolon
 2. value defines delay between each shot - in 100ms increments
 3. value defines shutter hold time (how long is shutter button pressed) - in 100ms increments
 
-For example, following command will take 5 photos with delay of 10 seconds and shutter will be presed for 50ms.
+For example, following command will take 5 photos with delay of 10 seconds and shutter will be pressed for 100ms.
 `5,100,1;`
 
 _More values will be used in future._
