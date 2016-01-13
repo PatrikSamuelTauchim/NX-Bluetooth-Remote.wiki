@@ -4,7 +4,7 @@
 ![](https://github.com/PatrikSamuelTauchim/NX-Bluetooth-Remote/blob/master/other/wiki/images/Screenshot_2015-12-30-21-23-27.png)
 
 # Custom / terminal
-You can use any serial terminal aplication to send commands to the NX BlueTooth Remote via wired (USB) or wireless (BlueTooth) serial port.
+You can use any serial terminal aplication to send commands to the NX Bluetooth Remote via wired (USB) or wireless (Bluetooth) serial port.
 * Baudrate is 9600
 * You can also make your own custom app or script
 
